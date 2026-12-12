@@ -3,45 +3,84 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Privacy policy for Prime Fuse, a number puzzle game for Android.">
 <title>Prime Fuse - Privacy Policy</title>
 <style>
-  body { font-family: system-ui, sans-serif; line-height: 1.6; max-width: 40rem; margin: 0 auto; padding: 1.5rem; color: #24324a; }
-  h1, h2 { line-height: 1.25; }
+  :root { --bg: #f5f8fc; --card: #fff; --ink: #24324a; --muted: #6b7894; --link: #5b5bd6; }
+  @media (prefers-color-scheme: dark) {
+    :root { --bg: #141a2e; --card: #212944; --ink: #eef2fb; --muted: #a7b2cc; --link: #9d9df5; }
+  }
+  * { box-sizing: border-box; }
+  body { margin: 0; font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; line-height: 1.65; background: var(--bg); color: var(--ink); }
+  header { background: linear-gradient(135deg, #4ba3d4, #8a4fd0); color: #fff; text-align: center; padding: 3rem 1rem 5rem; }
+  .logo { display: flex; justify-content: center; gap: clamp(2px, 1vw, 6px); }
+  .logo span { width: clamp(26px, 8vw, 44px); aspect-ratio: 1; display: grid; place-items: center; background: #fff; color: var(--c); font-weight: 900; font-size: clamp(15px, 4.6vw, 25px); border-radius: 22%; box-shadow: 0 4px 0 rgba(20, 24, 60, .3); transform: rotate(-6deg); }
+  .logo span:nth-child(even) { transform: rotate(6deg); }
+  .logo i { width: clamp(6px, 3vw, 16px); }
+  h1 { margin: 1.5rem 0 .5rem; font-size: clamp(1.8rem, 6vw, 2.6rem); line-height: 1.2; }
+  .date { display: inline-block; background: rgba(255, 255, 255, .2); border-radius: 99px; padding: .25rem .9rem; font-size: .9rem; }
+  main { max-width: 44rem; margin: -3rem auto 0; padding: 0 1rem; }
+  .intro, section { background: var(--card); border-radius: 18px; padding: 1.4rem 1.5rem; margin-bottom: 1rem; box-shadow: 0 6px 20px rgba(36, 50, 74, .1); }
+  .intro { font-size: 1.1rem; }
+  .intro p, section p:last-child, section ul:last-child { margin-bottom: 0; }
+  .intro p { margin-top: 0; }
+  section { border-left: 6px solid var(--accent); }
+  h2 { display: flex; align-items: center; gap: .75rem; margin: 0 0 .5rem; font-size: 1.25rem; }
+  .badge { flex: none; width: 2.4rem; height: 2.4rem; display: grid; place-items: center; border-radius: 50%; background: var(--accent); font-size: 1.15rem; }
+  ul { padding-left: 1.2rem; }
+  li { margin-bottom: .4rem; }
+  li::marker { color: var(--accent); }
+  a { color: var(--link); overflow-wrap: anywhere; }
+  footer { text-align: center; color: var(--muted); font-size: .9rem; padding: 1.5rem 1rem 2.5rem; }
 </style>
 </head>
 <body>
-<h1>Prime Fuse Privacy Policy</h1>
-<p>Effective date: 12 December 2026</p>
+<header>
+<div class="logo" role="img" aria-label="Prime Fuse"><span style="--c: #4BA3D4">P</span><span style="--c: #5B5BD6">R</span><span style="--c: #8A4FD0">I</span><span style="--c: #B8459F">M</span><span style="--c: #D9487A">E</span><i></i><span style="--c: #E8743B">F</span><span style="--c: #4BA3D4">U</span><span style="--c: #5B5BD6">S</span><span style="--c: #8A4FD0">E</span></div>
+<h1>Privacy Policy</h1>
+<span class="date">Effective date: 12 December 2026</span>
+</header>
+<main>
+<div class="intro">
 <p>Prime Fuse is a puzzle game for Android published by Rushikesh Purohit ("we").</p>
-
-<h2>What we collect</h2>
+</div>
+<section style="--accent: #4BA3D4">
+<h2><span class="badge" aria-hidden="true">&#128190;</span>What we collect</h2>
 <p>We do not ask you to create an account and we do not run our own servers. Your games, best scores,
 badges and settings are stored on your device. If Android backup is turned on, your device may include
 this game data in your own Google account backup.</p>
-
-<h2>Advertising</h2>
+</section>
+<section style="--accent: #5B5BD6">
+<h2><span class="badge" aria-hidden="true">&#128227;</span>Advertising</h2>
 <p>The game shows ads using Google AdMob. To show and measure ads and to prevent fraud, Google may
 collect and process information such as your device's advertising ID and other identifiers, IP address
 (which indicates approximate location), how you interact with the app and with ads, and diagnostic data.
 See <a href="https://policies.google.com/technologies/partner-sites">how Google uses information from
 apps that use its services</a> and the <a href="https://policies.google.com/privacy">Google Privacy
 Policy</a>.</p>
-
-<h2>Your choices</h2>
+</section>
+<section style="--accent: #8A4FD0">
+<h2><span class="badge" aria-hidden="true">&#9881;&#65039;</span>Your choices</h2>
 <ul>
   <li>Where the law requires consent, the game asks before ads use your data. You can change your choice
       with the Privacy button on the home screen.</li>
   <li>You can reset or delete your advertising ID in your Android settings.</li>
   <li>Uninstalling the game, or clearing its storage, deletes the game data on your device.</li>
 </ul>
-
-<h2>Children</h2>
+</section>
+<section style="--accent: #B8459F">
+<h2><span class="badge" aria-hidden="true">&#129490;</span>Children</h2>
 <p>Prime Fuse is not directed at children under 13.</p>
-
-<h2>Changes</h2>
+</section>
+<section style="--accent: #D9487A">
+<h2><span class="badge" aria-hidden="true">&#128260;</span>Changes</h2>
 <p>We will post any change to this policy on this page and update the effective date.</p>
-
-<h2>Contact</h2>
+</section>
+<section style="--accent: #E8743B">
+<h2><span class="badge" aria-hidden="true">&#9993;&#65039;</span>Contact</h2>
 <p>Questions: <a href="mailto:photo.find.ai@gmail.com">photo.find.ai@gmail.com</a></p>
+</section>
+</main>
+<footer>&copy; 2026 Rushikesh Purohit &middot; Prime Fuse</footer>
 </body>
 </html>
